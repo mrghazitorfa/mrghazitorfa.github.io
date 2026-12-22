@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>غازي ضرغام طرفة — مهندس ميكاترونيك</title>
+<meta name="description" content="الملف المهني لغازي ضرغام طرفة (Ghazi Dergham Torfa): مهندس ميكاترونيك في مسقط، خبرة في الدعم التقني وتقنية التعليم وتدريب الروبوتات، معتمد VEX IQ وGemini Certified Educator." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Clean tech palette: ink, electric blue, mint, light grey */
+  --ink:#0F172A; --ink-2:#0B1220; --ink-3:#1E293B;
+  --blue:#2563EB; --blue-dark:#1D4ED8; --blue-deep:#1E40AF; --blue-soft:#DBEAFE;
+  --mint:#2DD4BF; --mint-light:#5EEAD4; --teal-dark:#0F766E; --teal-deep:#115E59;
+  --bg:#F8FAFC; --bg-2:#EDF2F7; --surface:#FFFFFF;
+  --text:#0F172A; --muted:#475569; --line:#E2E8F0;
+  --on-dark:#F8FAFC; --on-dark-muted:#B6C2D4;
+  --on-dark-line:rgba(248,250,252,.16);
+  --radius:20px; --shadow:0 18px 40px rgba(15,23,42,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0B1220; --bg-2:#0E1930; --surface:#111C30;
+    --text:#E6EDF7; --muted:#A8B6C8; --line:#24344D;
+    --blue:#3B82F6; --blue-dark:#60A5FA; --blue-soft:#17293F;
+    --teal-dark:#2DD4BF;
+    --shadow:0 18px 40px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"IBM Plex Sans Arabic", system-ui, sans-serif;
+  font-size:17px; line-height:1.75;
+  padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif; line-height:1.35; margin:0}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px); margin-inline:auto}
+:focus-visible{outline:3px solid var(--mint); outline-offset:3px; border-radius:6px}
+.ltr{direction:ltr; unicode-bidi:isolate}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(720px 420px at 12% -10%, rgba(37,99,235,.42), transparent 60%),
+    radial-gradient(560px 380px at 95% 110%, rgba(45,212,191,.28), transparent 60%),
+    linear-gradient(160deg, var(--ink-3) 0%, var(--ink) 55%, var(--ink-2) 100%);
+  color:var(--on-dark); position:relative; overflow:hidden;
+}
+.hero::after{
+  content:""; position:absolute; inset:auto -60px -90px auto; width:340px; height:340px;
+  border:1.5px solid rgba(45,212,191,.22); border-radius:50%;
+  box-shadow:0 0 0 44px rgba(37,99,235,.07), 0 0 0 92px rgba(45,212,191,.04);
+  pointer-events:none;
+}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:22px; flex-wrap:wrap}
+.brand{font-family:"Noto Kufi Arabic",sans-serif; font-weight:800; font-size:1.25rem; display:flex; align-items:center; gap:10px}
+.brand .dot{width:11px;height:11px;border-radius:50%;background:var(--mint);flex:none;box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+.nav-links{display:flex; gap:6px; flex-wrap:wrap}
+.nav-links a{
+  text-decoration:none; color:var(--on-dark-muted); font-weight:500; font-size:.95rem;
+  padding:10px 14px; border-radius:999px; min-height:44px; display:inline-flex; align-items:center;
+  transition:background .2s, color .2s;
+}
+.nav-links a:hover{background:rgba(248,250,252,.1); color:var(--on-dark)}
+.hero-grid{display:grid; grid-template-columns:1.25fr .75fr; gap:48px; align-items:center; padding-block:56px 72px; position:relative; z-index:1}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:9px; font-weight:600; font-size:.92rem;
+  color:var(--mint-light); background:rgba(45,212,191,.12); border:1px solid rgba(45,212,191,.4);
+  padding:7px 16px; border-radius:999px;
+}
+.eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);flex:none}
+.hero h1{font-size:clamp(2.4rem,6.4vw,3.9rem); font-weight:800; margin-block:22px 14px}
+.hero h1 .accent{color:var(--mint)}
+.hero .en-name{font-size:1.08rem; font-weight:600; letter-spacing:.03em; color:var(--mint-light); margin-block:-6px 16px; text-align:right}
+.card-portrait .sub-en{color:var(--on-dark-muted); font-weight:600; font-size:.98rem; letter-spacing:.02em; margin-block:-10px 16px; text-align:right}
+.hero .role{font-size:clamp(1.12rem,2.6vw,1.4rem); font-weight:600; color:var(--on-dark)}
+.hero .promise{color:var(--on-dark-muted); max-width:36em; margin-block-start:14px; font-size:1.05rem}
+.hero-cta{display:flex; gap:14px; flex-wrap:wrap; margin-block-start:32px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-weight:700;
+  padding:14px 26px; border-radius:999px; min-height:52px; font-size:1rem;
+  transition:transform .18s, background .18s, border-color .18s;
+}
+.btn-primary{background:#2563EB; color:#FFFFFF}
+.btn-primary:hover{background:#1D4ED8; transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(248,250,252,.35); color:var(--on-dark)}
+.btn-ghost:hover{border-color:var(--mint); color:var(--mint-light); transform:translateY(-2px)}
+.hero-facts{display:flex; gap:10px; flex-wrap:wrap; margin-block-start:34px; list-style:none; padding:0}
+.hero-facts li{
+  font-size:.92rem; font-weight:500; color:var(--on-dark-muted);
+  border:1px solid var(--on-dark-line); border-radius:999px; padding:7px 15px;
+  display:inline-flex; align-items:center; gap:8px;
+}
+.hero-facts svg{flex:none}
+
+/* Summary card */
+.card-portrait{
+  background:linear-gradient(165deg, rgba(248,250,252,.09), rgba(248,250,252,.03));
+  border:1px solid var(--on-dark-line); border-radius:28px; padding:34px 30px;
+  backdrop-filter:blur(4px);
+}
+.monogram{
+  width:104px; height:104px; border-radius:30px; display:grid; place-items:center;
+  background:linear-gradient(145deg, #2563EB, #1E40AF);
+  border:1.5px solid rgba(45,212,191,.55);
+  font-family:"Noto Kufi Arabic",sans-serif; font-size:3rem; font-weight:800; color:#FFFFFF;
+  box-shadow:0 16px 32px rgba(37,99,235,.35); margin-block-end:22px;
+}
+.card-portrait h2{font-size:1.45rem}
+.card-portrait .sub{color:var(--mint-light); font-weight:600; margin-block:4px 16px}
+.card-portrait dl{margin:0; display:grid; gap:12px}
+.card-portrait .row{display:flex; justify-content:space-between; gap:16px; border-block-start:1px solid rgba(248,250,252,.12); padding-block-start:12px; font-size:.96rem}
+.card-portrait dt{color:var(--on-dark-muted); flex:none}
+.card-portrait dd{margin:0; font-weight:600; text-align:end; overflow-wrap:anywhere}
+.card-portrait dd a{text-decoration:none}
+.card-portrait dd a:hover{color:var(--mint-light)}
+
+/* ---------- Sections ---------- */
+section{padding-block:76px}
+.section-head{max-width:44em; margin-block-end:40px}
+.kicker{color:var(--blue-dark); font-weight:700; font-size:.95rem; display:flex; align-items:center; gap:10px}
+.kicker::before{content:""; width:28px; height:2.5px; background:linear-gradient(90deg, var(--blue), var(--mint)); border-radius:2px; flex:none}
+.section-head h2{font-size:clamp(1.7rem,4vw,2.4rem); font-weight:800; margin-block:10px}
+.section-head p{color:var(--muted)}
+
+/* Summary */
+.about-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:start}
+.about-grid .lead{font-size:1.15rem; line-height:1.9}
+.about-grid .lead + p{margin-block-start:16px; color:var(--muted)}
+.highlights{display:grid; gap:14px; list-style:none; margin:0; padding:0}
+.highlights li{
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+  padding:20px 22px; display:flex; gap:16px; align-items:flex-start;
+}
+.highlights .ic{
+  width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;
+  background:var(--blue-soft); color:var(--blue-dark);
+}
+.highlights h3{font-size:1.05rem; margin-block-end:2px}
+.highlights p{color:var(--muted); font-size:.97rem}
+
+/* Skills */
+.skills{background:var(--bg-2)}
+.cards{display:grid; grid-template-columns:repeat(2,1fr); gap:22px}
+.xcard{
+  background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:30px;
+  transition:transform .2s, box-shadow .2s, border-color .2s;
+}
+.xcard:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:rgba(37,99,235,.35)}
+.xcard.wide{grid-column:span 2}
+.xcard .ic{
+  width:54px;height:54px;border-radius:17px;display:grid;place-items:center;margin-block-end:18px;
+  color:#FFFFFF;
+}
+.xcard:nth-child(1) .ic{background:linear-gradient(145deg,#2563EB,#1D4ED8)}
+.xcard:nth-child(2) .ic{background:linear-gradient(145deg,#0F766E,#115E59)}
+.xcard:nth-child(3) .ic{background:linear-gradient(145deg,#1E293B,#0F172A)}
+.xcard:nth-child(4) .ic{background:linear-gradient(145deg,#0284C7,#0369A1)}
+.xcard:nth-child(5) .ic{background:linear-gradient(145deg,#2563EB,#0F766E)}
+.xcard h3{font-size:1.25rem; margin-block-end:6px}
+.tags{display:flex; gap:8px; flex-wrap:wrap; list-style:none; padding:0; margin:16px 0 0}
+.tags li{font-size:.9rem; font-weight:600; background:var(--bg); border:1px solid var(--line); color:var(--muted); padding:6px 14px; border-radius:999px}
+@media (prefers-color-scheme: dark){ .tags li{background:var(--bg-2)} }
+
+/* Experience timeline */
+.exp-list{list-style:none; margin:0; padding:0; position:relative}
+.exp-list::before{
+  content:""; position:absolute; inset-block:16px; inset-inline-start:23px; width:2px;
+  background:linear-gradient(var(--blue), var(--mint)); opacity:.5;
+}
+.exp-list > li{display:flex; gap:22px; padding-block:22px; position:relative}
+.exp-list .node{
+  width:48px;height:48px;flex:none;border-radius:50%;display:grid;place-items:center;z-index:1;
+  background:var(--surface); border:2px solid var(--blue); color:var(--blue-dark);
+}
+.exp-body{flex:1; min-width:0}
+.exp-head{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap}
+.exp-head h3{font-size:1.18rem}
+.date-pill{
+  font-size:.82rem; font-weight:700; padding:3px 13px; border-radius:999px; white-space:nowrap;
+  background:rgba(45,212,191,.14); color:var(--teal-dark); border:1px solid rgba(20,184,166,.45);
+}
+.org{color:var(--blue-dark); font-weight:600; margin-block-start:3px}
+.exp-body ul{margin:10px 0 0; padding-inline-start:20px; color:var(--muted)}
+.exp-body ul li{margin-block:3px}
+.exp-body ul li::marker{color:var(--mint)}
+
+/* Education, certifications, languages */
+.edu-cert{background:var(--bg-2)}
+.edu-card{
+  background:
+    radial-gradient(480px 260px at 92% -30%, rgba(37,99,235,.5), transparent 60%),
+    radial-gradient(380px 220px at 4% 120%, rgba(45,212,191,.28), transparent 60%),
+    linear-gradient(155deg, var(--ink-3), var(--ink-2));
+  color:var(--on-dark); border-radius:28px; padding:clamp(28px,5vw,44px);
+  display:flex; gap:26px; align-items:center; flex-wrap:wrap; margin-block-end:26px;
+}
+.edu-card .ic{
+  width:72px;height:72px;flex:none;border-radius:22px;display:grid;place-items:center;
+  background:rgba(45,212,191,.14); border:1px solid rgba(45,212,191,.45); color:var(--mint-light);
+}
+.edu-card h3{font-size:clamp(1.25rem,3vw,1.6rem)}
+.edu-card p{color:var(--on-dark-muted); margin-block-start:4px}
+.edu-card .year{
+  margin-inline-start:auto; font-family:"Noto Kufi Arabic",sans-serif; font-weight:800;
+  font-size:clamp(1.8rem,4vw,2.6rem); color:var(--mint);
+}
+.cert-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; list-style:none; margin:0; padding:0}
+.cert-grid li{
+  background:var(--surface); border:1px solid var(--line); border-radius:18px;
+  padding:18px 20px; display:flex; gap:14px; align-items:flex-start;
+}
+.cert-grid .ic{
+  width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;
+  background:var(--blue-soft); color:var(--blue-dark);
+}
+.cert-grid h3{font-size:1rem; line-height:1.5}
+.cert-grid p{color:var(--muted); font-size:.92rem}
+.lang-row{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; list-style:none; margin:26px 0 0; padding:0}
+.lang-row li{
+  background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:20px 22px;
+}
+.lang-row h3{font-size:1.08rem}
+.lang-row p{color:var(--muted); font-size:.95rem; margin-block-start:2px}
+
+/* Closing / contact */
+.closing{padding-block-end:88px}
+.closing-box{
+  background:
+    radial-gradient(520px 300px at 90% -20%, rgba(37,99,235,.45), transparent 60%),
+    radial-gradient(420px 260px at 5% 115%, rgba(45,212,191,.25), transparent 60%),
+    linear-gradient(155deg, var(--ink-3), var(--ink-2));
+  color:var(--on-dark); border-radius:32px; padding:clamp(36px,6vw,64px);
+  display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center;
+}
+.closing-box h2{font-size:clamp(1.6rem,3.6vw,2.2rem); font-weight:800; margin-block-end:14px}
+.closing-box p{color:var(--on-dark-muted); max-width:36em}
+.contact-list{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+.contact-list a{
+  display:flex; align-items:center; gap:14px; text-decoration:none;
+  border:1px solid var(--on-dark-line); border-radius:18px; padding:16px 20px;
+  background:rgba(248,250,252,.05); font-weight:600; min-height:56px;
+  transition:border-color .18s, background .18s;
+}
+.contact-list a:hover{border-color:var(--mint); background:rgba(45,212,191,.1)}
+.contact-list svg{flex:none; color:var(--mint)}
+.contact-list .val{overflow-wrap:anywhere}
+.contact-list .lbl{display:block; font-size:.85rem; font-weight:500; color:var(--on-dark-muted)}
+
+footer{border-block-start:1px solid var(--line); padding-block:28px 36px; color:var(--muted); font-size:.94rem}
+.footer-in{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr; gap:36px; padding-block:40px 56px}
+  .about-grid,.closing-box{grid-template-columns:1fr; gap:32px}
+  .cards,.cert-grid{grid-template-columns:1fr}
+  .xcard.wide{grid-column:span 1}
+  .lang-row{grid-template-columns:1fr}
+  section{padding-block:56px}
+  .nav-links a{padding:8px 10px}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .xcard{padding:24px 20px}
+  .hero-cta .btn{flex:1}
+  .card-portrait .row{flex-direction:column; gap:2px}
+  .card-portrait dd{text-align:start}
+  .exp-list > li{gap:14px}
+  .exp-list .node{width:40px;height:40px}
+  .exp-list::before{inset-inline-start:19px}
+  .edu-card .year{margin-inline-start:0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="التنقّل الرئيسي">
+      <span class="brand"><span class="dot" aria-hidden="true"></span>غازي طرفة</span>
+      <div class="nav-links">
+        <a href="#about">الملخص</a>
+        <a href="#skills">المهارات</a>
+        <a href="#experience">الخبرة</a>
+        <a href="#certifications">الشهادات</a>
+        <a href="#contact">تواصل</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>مسقط · سلطنة عُمان</span>
+        <h1>غازي ضرغام <span class="accent">طرفة</span></h1>
+        <p class="en-name ltr" lang="en">Ghazi Dergham Torfa</p>
+        <p class="role">مهندس ميكاترونيك — دعم تقني وتقنية تعليم وتدريب روبوتات</p>
+        <p class="promise">خبرة في الدعم التقني وتركيب أنظمة <span class="ltr">VDI</span> للمدارس والجامعات والوزارات، وفي تدريس <span class="ltr">Arduino</span> والطباعة ثلاثية الأبعاد و<span class="ltr">VEX IQ</span> للطلاب.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:mrghazitorfa@gmail.com">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            راسلني بالبريد
+          </a>
+          <a class="btn btn-ghost" href="tel:+96878845467">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5.5-2.5 1.5a12 12 0 0 0 5.5 5.5L15.5 13 21 15v4a2 2 0 0 1-2.2 2A18.5 18.5 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg>
+            <span class="ltr">+968 78845467</span>
+          </a>
+        </div>
+        <ul class="hero-facts">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-2 8 5.5-3 5.5 3-2-8"/></svg><span class="ltr">VEX IQ</span> معتمد</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg><span class="ltr">Gemini Certified Educator</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>بكالوريوس ميكاترونيك <span class="ltr">2024</span></li>
+        </ul>
+      </div>
+
+      <aside class="card-portrait" aria-label="بطاقة تعريفية مختصرة">
+        <div class="monogram" aria-hidden="true">غ</div>
+        <h2>غازي ضرغام طرفة</h2>
+        <p class="sub">مهندس ميكاترونيك</p>
+        <p class="sub-en ltr" lang="en">Ghazi Dergham Torfa</p>
+        <dl>
+          <div class="row"><dt>الموقع</dt><dd>مسقط، عُمان</dd></div>
+          <div class="row"><dt>التعليم</dt><dd>جامعة تشرين — بكالوريوس هندسة الميكاترونيك <span class="ltr">2024</span></dd></div>
+          <div class="row"><dt>الشهادات</dt><dd><span class="ltr">VEX IQ</span> · <span class="ltr">Gemini Certified Educator</span></dd></div>
+          <div class="row"><dt>البريد</dt><dd><a class="ltr" href="mailto:mrghazitorfa@gmail.com">mrghazitorfa@gmail.com</a></dd></div>
+          <div class="row"><dt>الهاتف</dt><dd><a class="ltr" href="tel:+96878845467">+968 78845467</a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Professional summary -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">الملخص المهني</p>
+        <h2>هندسة تلتقي بالتعليم</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="lead">مهندس ميكاترونيك مقيم في مسقط، بخبرة في الدعم التقني وتقنية التعليم وتدريب الروبوتات. قدّمت الدعم التقني وركّبت أنظمة <span class="ltr">VDI</span> للمدارس والجامعات والوزارات، ودرّست الطلاب <span class="ltr">Arduino</span> والطباعة ثلاثية الأبعاد و<span class="ltr">VEX IQ</span>.</p>
+          <p>حاصل على شهادة <span class="ltr">VEX IQ</span> وعلى اعتماد <span class="ltr">Gemini Certified Educator</span> من <span class="ltr">Google for Education</span>، وأجمع في عملي بين الهندسة وتقنية المعلومات والمبيعات التقنية لقطاع التعليم.</p>
+        </div>
+        <ul class="highlights">
+          <li>
+            <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <div><h3>دعم تقني و<span class="ltr">VDI</span></h3><p>تركيب أنظمة <span class="ltr">VDI (Zero Client)</span> من الصفر وتدريب المستخدمين وحلّ المشكلات في المدارس والجامعات والوزارات.</p></div>
+          </li>
+          <li>
+            <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><rect x="4" y="8" width="16" height="11" rx="3"/><circle cx="9" cy="13.5" r="1" fill="currentColor"/><circle cx="15" cy="13.5" r="1" fill="currentColor"/><path d="M9.5 16.5h5"/></svg></span>
+            <div><h3>تدريب روبوتات</h3><p>جلسات تدريب على روبوتات <span class="ltr">VEX</span> للطلاب، وتدريس <span class="ltr">Arduino</span> والطباعة ثلاثية الأبعاد.</p></div>
+          </li>
+          <li>
+            <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-2 8 5.5-3 5.5 3-2-8"/></svg></span>
+            <div><h3>اعتمادات معترف بها</h3><p><span class="ltr">VEX IQ</span> معتمد، و<span class="ltr">Gemini Certified Educator</span> من <span class="ltr">Google for Education</span>.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical skills -->
+  <section id="skills" class="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">المهارات</p>
+        <h2>المهارات التقنية والمهنية</h2>
+        <p>خمس مجموعات تجمع بين الهندسة وتقنية المعلومات والأعمال والبيانات.</p>
+      </div>
+      <div class="cards">
+        <article class="xcard">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg></span>
+          <h3>الهندسة والأتمتة</h3>
+          <ul class="tags">
+            <li>أنظمة الميكاترونيك</li><li>تصميم الدوائر الإلكترونية</li><li>تصميم <span class="ltr">PCB</span></li>
+            <li class="ltr">Arduino</li><li class="ltr">CNC</li><li class="ltr">SolidWorks</li>
+            <li>إنترنت الأشياء <span class="ltr">IoT</span></li><li>الأنظمة المدمجة</li><li class="ltr">VEX IQ</li>
+          </ul>
+        </article>
+        <article class="xcard">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+          <h3>تقنية المعلومات والبرمجيات</h3>
+          <ul class="tags">
+            <li>الدعم التقني</li><li>حلّ المشكلات التقنية</li><li>تطوير الويب</li>
+            <li class="ltr">Flutter &amp; Dart</li><li class="ltr">MATLAB</li><li class="ltr">C++</li>
+            <li>برمجة <span class="ltr">Scratch</span></li><li>تركيب <span class="ltr">VDI (Zero Client)</span></li>
+            <li class="ltr">Google for Education</li>
+          </ul>
+        </article>
+        <article class="xcard">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5.5-5.5 3.5 3.5L20.5 6.5"/><path d="M14.5 6.5h6v6"/></svg></span>
+          <h3>الأعمال والإدارة</h3>
+          <ul class="tags">
+            <li>المبيعات</li><li>تطوير الأعمال</li><li>إدارة علاقات العملاء</li>
+          </ul>
+        </article>
+        <article class="xcard">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>
+          <h3>البيانات والأنظمة</h3>
+          <ul class="tags">
+            <li>أنظمة <span class="ltr">Excel</span> متقدمة</li><li>أنظمة التتبع المالي</li><li>إعداد التقارير</li>
+          </ul>
+        </article>
+        <article class="xcard wide">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 15.4c1.6.7 2.7 2.2 3 4.6"/></svg></span>
+          <h3>المهارات الشخصية</h3>
+          <ul class="tags">
+            <li>حلّ المشكلات</li><li>التواصل</li><li>القدرة على التكيّف</li><li>التفكير التحليلي</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work experience -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">الخبرة العملية</p>
+        <h2>مسيرتي المهنية</h2>
+        <p>من التصميم الميكانيكي الحرّ منذ <span class="ltr">2020</span> إلى المبيعات والدعم التقني لقطاع التعليم في مسقط.</p>
+      </div>
+      <ol class="exp-list">
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5a2.5 2.5 0 0 1 2.5-2.5h3A2.5 2.5 0 0 1 16 5v2"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>أخصائي مبيعات ودعم تقني — قطاع التعليم</h3>
+              <span class="date-pill">أغسطس <span class="ltr">2026</span> – نوفمبر <span class="ltr">2026</span></span>
+            </div>
+            <p class="org"><span class="ltr">Digital MQR</span> · مسقط، عُمان</p>
+            <ul>
+              <li>تقديم الدعم التقني ودعم تقنية المعلومات للمدارس والجامعات والوزارات الحكومية.</li>
+              <li>تركيب أنظمة <span class="ltr">VDI (Zero Client)</span> من الصفر، وتدريب المستخدمين، وحلّ المشكلات.</li>
+              <li>تقديم جلسات تدريب على روبوتات <span class="ltr">VEX</span> للطلاب.</li>
+              <li>دعم نشر واستخدام حلول <span class="ltr">Google for Education</span>.</li>
+              <li>مبيعات تقنية تعليم للشركات والمؤسسات (<span class="ltr">Google for Education</span>، <span class="ltr">Acer Chromebooks</span>، <span class="ltr">Epson</span>) للمدارس.</li>
+              <li>المساهمة في إعداد وتوثيق المناقصات الحكومية.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>مهندس إلكترونيات وتصميم <span class="ltr">PCB</span></h3>
+              <span class="date-pill">مارس <span class="ltr">2026</span> – أبريل <span class="ltr">2026</span></span>
+            </div>
+            <p class="org">منطقة سند الصناعية · مسقط، عُمان</p>
+            <ul>
+              <li>تصميم الدوائر الإلكترونية ومخططات <span class="ltr">PCB</span> لشواحن الهواتف المحمولة.</li>
+              <li>اختبار دوائر الشواحن وحلّ مشكلاتها من حيث الكفاءة والسلامة.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>أخصائي دعم تقني ومدرّب تقني</h3>
+              <span class="date-pill">سبتمبر <span class="ltr">2025</span> – يناير <span class="ltr">2026</span></span>
+            </div>
+            <p class="org">مدرسة الفردوس الخاصة الدولية · مسقط، عُمان</p>
+            <ul>
+              <li>تقديم الدعم التقني لأنظمة المدرسة وبنيتها التحتية لتقنية المعلومات.</li>
+              <li>إدارة ومتابعة أجهزة الطلاب والعمليات التقنية.</li>
+              <li>تقديم جلسات تدريب في البرمجة والروبوتات والإلكترونيات.</li>
+              <li>تدريس <span class="ltr">Arduino</span> و<span class="ltr">MATLAB</span> وبرمجة <span class="ltr">Scratch</span> و<span class="ltr">STEAM</span> والطباعة ثلاثية الأبعاد وتطبيقات <span class="ltr">VEX IQ</span> للطلاب.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5.5-5.5 3.5 3.5L20.5 6.5"/><path d="M14.5 6.5h6v6"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>منسّق تطوير أعمال وفعاليات</h3>
+              <span class="date-pill">يوليو <span class="ltr">2025</span> – سبتمبر <span class="ltr">2025</span></span>
+            </div>
+            <p class="org">عمل حرّ — الترفيه والمعارض · مسقط، عُمان</p>
+            <ul>
+              <li>تطوير شراكات مع مراكز التسوق ومنظّمي الفعاليات.</li>
+              <li>إعداد ملفات الشركات والمقترحات والعروض التقديمية.</li>
+              <li>تصميم المواد التسويقية للمعارض والفعاليات.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16l-1.2 12.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 7z"/><path d="M8.5 10V6a3.5 3.5 0 0 1 7 0v4"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>مسؤول مبيعات وتسويق</h3>
+              <span class="date-pill">مايو <span class="ltr">2025</span> – يوليو <span class="ltr">2025</span></span>
+            </div>
+            <p class="org"><span class="ltr">Between Delivery Company</span> · مسقط، عُمان</p>
+            <ul>
+              <li>إبرام أكثر من <span class="ltr">10</span> عقود مع مطاعم وشركاء أعمال.</li>
+              <li>توسيع قاعدة عملاء الشركة وتعزيز حضورها في السوق.</li>
+              <li>دعم نموّ الأعمال عبر المبيعات وإدارة العلاقات.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h9L19.5 7v14.5h-13.5z"/><path d="M14.5 2.5v5h5M9 13h6M9 17h6"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>محاسب ومدقّق إداري ومالي</h3>
+              <span class="date-pill">مارس <span class="ltr">2025</span> – مايو <span class="ltr">2025</span></span>
+            </div>
+            <p class="org">مكتب سند · مسقط، عُمان</p>
+            <ul>
+              <li>التدقيق المالي وإعداد التقارير والعمليات المحاسبية.</li>
+              <li>تطوير أنظمة <span class="ltr">Excel</span> للمحاسبة وإدارة العمليات.</li>
+              <li>بناء أنظمة إدارة وتتبّع العقارات.</li>
+              <li>تقديم الدعم التقني ودعم تقنية المعلومات داخل المكتب.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="node"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L9 14l3 3 6-4z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>مصمّم ميكانيكي (عمل حرّ)</h3>
+              <span class="date-pill"><span class="ltr">2020</span> – حتى الآن</span>
+            </div>
+            <p class="org">عمل حرّ · عن بُعد</p>
+            <ul>
+              <li>تصميم القطع الميكانيكية والنماذج ثلاثية الأبعاد باستخدام برامج <span class="ltr">CAD</span>.</li>
+              <li>تطوير مواقع وتطبيقات هواتف للعملاء.</li>
+              <li>العمل على مشاريع هندسية وبرمجية حرّة متعددة.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Education, certifications, languages -->
+  <section id="certifications" class="edu-cert">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">التعليم والشهادات</p>
+        <h2>المؤهلات والاعتمادات</h2>
+      </div>
+
+      <div class="edu-card">
+        <span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></span>
+        <div>
+          <h3>بكالوريوس هندسة الميكاترونيك</h3>
+          <p>جامعة تشرين (<span class="ltr">Tishreen University</span>) — اللاذقية، سوريا</p>
+        </div>
+        <span class="year ltr">2024</span>
+      </div>
+
+      <ul class="cert-grid">
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-2 8 5.5-3 5.5 3-2-8"/></svg></span>
+          <div><h3>شهادة <span class="ltr">VEX IQ</span></h3><p><span class="ltr">VEX Robotics (VEX PD+)</span> · أكتوبر <span class="ltr">2026</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-2 8 5.5-3 5.5 3-2-8"/></svg></span>
+          <div><h3><span class="ltr">Gemini Certified Educator</span></h3><p><span class="ltr">Google for Education</span> · سبتمبر <span class="ltr">2026</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div><h3>أساسيات الدعم التقني</h3><p><span class="ltr">Google (Coursera)</span> · <span class="ltr">2024</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+          <div><h3><span class="ltr">The Complete Flutter Development Guide</span></h3><p><span class="ltr">Udemy</span> · <span class="ltr">2024</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+          <div><h3>مقدمة إلى <span class="ltr">Dart</span></h3><p><span class="ltr">LinkedIn Learning</span> · <span class="ltr">2024</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 21 7.8v8.4l-9 5-9-5V7.8l9-5z"/><path d="M12 12.8 21 7.8M12 12.8 3 7.8M12 12.8v8.4"/></svg></span>
+          <div><h3><span class="ltr">SolidWorks</span></h3><p><span class="ltr">IT Sharks</span> · <span class="ltr">2023</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div><h3>أساسيات الحاسوب <span class="ltr">(ICDL-Base)</span></h3><p>إدراك · <span class="ltr">2023</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 21 7.8v8.4l-9 5-9-5V7.8l9-5z"/><path d="M12 12.8 21 7.8M12 12.8 3 7.8M12 12.8v8.4"/></svg></span>
+          <div><h3>الطباعة ثلاثية الأبعاد</h3><p>معارف · <span class="ltr">2025</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 21 7.8v8.4l-9 5-9-5V7.8l9-5z"/><path d="M12 12.8 21 7.8M12 12.8 3 7.8M12 12.8v8.4"/></svg></span>
+          <div><h3><span class="ltr">Tinkercad</span></h3><p>معارف · <span class="ltr">2025</span></p></div>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+          <div><h3>دورة <span class="ltr">HTML</span></h3><p>أكاديمية شيار · <span class="ltr">2022</span></p></div>
+        </li>
+      </ul>
+
+      <ul class="lang-row" aria-label="اللغات ورخصة القيادة">
+        <li><h3>العربية</h3><p>اللغة الأم</p></li>
+        <li><h3>الإنجليزية</h3><p>مستوى متوسط</p></li>
+        <li><h3>رخصة القيادة</h3><p>رخصة قيادة عُمانية سارية</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="closing">
+    <div class="wrap">
+      <div class="closing-box">
+        <div>
+          <h2>لنتواصل</h2>
+          <p>مهندس ميكاترونيك في مسقط بخبرة في الدعم التقني وتقنية التعليم وتدريب الروبوتات. يسعدني التواصل بخصوص فرص العمل أو التعاون.</p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <a href="mailto:mrghazitorfa@gmail.com">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              <span><span class="lbl">البريد الإلكتروني</span><span class="val ltr">mrghazitorfa@gmail.com</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+96878845467">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5.5-2.5 1.5a12 12 0 0 0 5.5 5.5L15.5 13 21 15v4a2 2 0 0 1-2.2 2A18.5 18.5 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg>
+              <span><span class="lbl">الهاتف</span><span class="val ltr">+968 78845467</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="#experience">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg>
+              <span><span class="lbl">الموقع</span><span class="val">مسقط، سلطنة عُمان</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <span>غازي ضرغام طرفة — مهندس ميكاترونيك · مسقط، عُمان</span>
+    <span class="ltr">mrghazitorfa@gmail.com</span>
+  </div>
+</footer>
+
+</body>
+</html>
